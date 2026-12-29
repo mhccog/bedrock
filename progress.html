@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f5f7">
+<title>Bedrock · Progress</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%232f8f5b%27/%3E%3Cpath d=%27M32 12 52 32 32 52 12 32Z%27 fill=%27white%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top" data-top></header>
+<main class="wrap">
+<p class="eyebrow">Progress</p>
+<h1>How far you've got</h1>
+<p class="muted">Saved on this device only.</p>
+<div class="rings" id="rings"></div>
+<section class="section"><h2>Drill rounds</h2><p class="small muted">Green: right first time. Pink: needed another try. Grey: not played yet.</p><div id="drillGrid"></div></section>
+<section class="section"><h2>Energy lesson</h2><div class="card pad" id="lessonProg"></div></section>
+<section class="section"><h2>Curriculum</h2><div class="card pad" id="currProg"></div></section>
+<section class="section"><button class="btn sec" id="resetBtn">Reset progress</button><span id="resetMsg" class="small muted" style="margin-left:8px"></span></section>
+<footer>Bedrock · how everything works · <a href="credits.html">Picture credits</a></footer>
+</main>
+<nav class="tabbar" data-tabs aria-label="Main"></nav>
+<script src="js/common.js"></script>
+<script src="data/drills.js"></script>
+<script src="data/curriculum.js"></script>
+<script src="js/progress.js"></script>
+</body>
+</html>

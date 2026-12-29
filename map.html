@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f5f5f7">
+<title>Bedrock · Domains map</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%232f8f5b%27/%3E%3Cpath d=%27M32 12 52 32 32 52 12 32Z%27 fill=%27white%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top" data-top></header>
+<main class="wrap">
+<p class="eyebrow">Domains map</p>
+<h1>What the world runs on</h1>
+<p class="muted">Thirteen domains, stacked on eight foundations. Tap one to see what it rests on.</p>
+<div class="stack" id="stack"></div>
+<div class="card pad detail" id="detail" aria-live="polite"></div>
+<details class="fold" style="margin-top:14px"><summary>How to read this map</summary><div class="body prose small">
+<p>The map is drawn as a stack: <strong>foundations at the bottom → physical world → built world → human world.</strong> Each layer depends on the one below it. Money needs trust and rules; the internet needs electricity and silicon; electricity needs physics.</p>
+<p>The count on each foundation is how many of the 13 domains lean on it in a big way. <em>This is a judgement from the domains table, not a published ranking.</em></p>
+<p><strong>Systems</strong> is the best lens, because it works everywhere. <strong>Energy</strong> is the deepest floor: nothing physical runs without it. That's why the curriculum starts with Energy (Module 1) and teaches Systems as soon as the physical basics are in place (Module 4).</p>
+<p>Green domains link to related sites: <a href="https://mhccog.github.io/soma/" target="_blank" rel="noopener">Soma</a> for the body and mind, and <a href="https://mhccog.github.io/wealth-trade-map/" target="_blank" rel="noopener">The Curiosity Atlas</a> for luxury and heritage industries.</p>
+</div></details>
+<section class="section" id="curriculum"><p class="eyebrow">Curriculum</p><h2>15 modules, deepest foundations first</h2><p class="muted">Do them in order. Each adds one layer to what the last one built. Tap a module for its goal, sources and picks.</p><div id="mods"></div></section>
+<footer>Bedrock · how everything works · <a href="credits.html">Picture credits</a></footer>
+</main>
+<nav class="tabbar" data-tabs aria-label="Main"></nav>
+<script src="js/common.js"></script>
+<script src="js/icons.js"></script>
+<script src="data/map.js"></script>
+<script src="data/curriculum.js"></script>
+<script src="js/map.js"></script>
+</body>
+</html>
